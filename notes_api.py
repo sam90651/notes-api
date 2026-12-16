@@ -12,4 +12,4 @@ def lambda_handler(event, context):
         return {"statusCode": 201, "body": json.dumps(note)}
 
     items = table.scan()["Items"]
-    return {"statusCode": 200, "body": json.dumps({"version": "v3", "notes": items})}
+    return {"statusCode": 200, "body": json.dumps({"version": "v4", "notes": items})}
