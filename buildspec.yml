@@ -1,0 +1,13 @@
+version: 0.2
+
+phases:
+  build:
+    commands:
+      - echo "Step 1 - check the code for errors"
+      - python -m py_compile notes_api.py
+      - echo "Step 2 - package the code"
+      - zip function.zip notes_api.py
+
+artifacts:
+  files:
+    - function.zip
